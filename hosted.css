@@ -1,0 +1,151 @@
+@font-face {
+    font-family: "MonoSpatial";
+    src: url("./fonts/MonoSpatial.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "SemiBoldItalic";
+    src: url("./fonts/LTSuperior-SemiBoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Italic";
+    src: url("./fonts/LTSuperior-Italic.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "CallingCode";
+    src: url("./fonts/CallingCode-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "BankPrinter";
+    src: url("./fonts/F25_Bank_Printer.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "BankPrinterBold";
+    src: url("./fonts/F25_Bank_Printer_Bold.ttf") format("truetype");
+}
+
+
+
+.atlas,
+#viewer {
+  color: #201f1c;
+}
+.atlas {
+  position: relative;
+  aspect-ratio: 2;
+  margin: 2vw auto 5vw;
+  max-width: 1680px;
+}
+.threads {
+  position: absolute;
+  width: 100%;
+  inset: 0;
+  stroke-width: 0.9;
+}
+#works button {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--width);
+  transform: translate(-50%, -50%);
+  font:
+    italic clamp(12px, 1.06vw, 17px)/1.15 Georgia,
+    serif;
+  color: #55514c;
+  text-align: left;
+}
+#works img {
+  display: block;
+  width: 100%;
+  max-height: min(13vw, 218px);
+  object-fit: contain;
+  transition: transform 0.25s;
+}
+#works span {
+  position: absolute;
+  top: 100%;
+  left: 6%;
+  margin-top: 5px;
+  background: white;
+}
+#works button:is(:hover, :focus-visible) {
+  z-index: 1;
+  color: black;
+  text-decoration: underline;
+}
+#works button:is(:hover, :focus-visible) img {
+  transform: translateY(-4px) scale(1.04);
+}
+.atlas-title {
+  position: absolute;
+  bottom: 1%;
+  width: 100%;
+  text-align: center;
+}
+.atlas-title h1 {
+  font:
+    bold clamp(48px, 5vw, 84px)/1 "Times New Roman",
+    serif;
+  letter-spacing: 0.025em;
+}
+.atlas-title a {
+  font: italic 14px Georgia;
+  color: #625e56;
+}
+#viewer::backdrop {
+  background: #25231e70;
+}
+#viewer img {
+  display: block;
+  width: 100%;
+  max-height: 56dvh;
+  object-fit: contain;
+}
+#viewer h2 {
+  margin: 0 32px 20px 0;
+  font-size: clamp(28px, 3vw, 42px);
+}
+#viewer p {
+  margin-bottom: 0;
+}
+@media (max-width: 850px) {
+  .atlas {
+    aspect-ratio: auto;
+    margin: 30px 0 54px;
+  }
+  .threads {
+    height: 100%;
+  }
+  #works {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px 7vw;
+    padding: 0 6vw 60px;
+  }
+  #works button {
+    position: relative;
+    inset: auto;
+    transform: none;
+    width: 100%;
+    font-size: 13px;
+  }
+  #works button:nth-child(even) {
+    top: 44px;
+  }
+  #works img {
+    max-height: 31vw;
+  }
+  #works span {
+    display: inline-block;
+    position: static;
+  }
+  .atlas-title {
+    position: relative;
+    margin-top: 22px;
+  }
+}

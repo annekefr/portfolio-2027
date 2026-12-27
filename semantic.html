@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Anneke Franzmeier — Semantic</title>
+    <link rel="stylesheet" href="timeline.css" />
+    <script src="timeline.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="index.html">← Anneke Franzmeier / Index</a>
+      <nav>
+        <a href="static.html">Static</a>
+        <a href="temporal.html">Temporal</a>
+        <a href="semantic.html" aria-current="page">Semantic</a>
+        <a href="hosted.html">Hosted</a>
+      </nav>
+    </header>
+    <main>
+      <div class="heading">
+        <h1>Semantic</h1>
+        <p>Writing</p>
+      </div>
+      <div class="scroll" tabindex="0" aria-label="Semantic timeline">
+        <div class="track" style="--count: 2">
+          <!-- Add an image inside each empty frame when ready. -->
+          <button aria-haspopup="dialog" aria-controls="seeit" style="--shift: 0">
+            <span class="label">SeeIt©</span>
+            <span class="frame"></span>
+            <span class="number">01 ↗</span>
+            <span class="year">Speculative fiction</span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="zond-5" style="--shift: 0">
+            <span class="label">Zond 5</span>
+            <span class="frame"></span>
+            <span class="number">02 ↗</span>
+            <span class="year">Creative nonfiction</span>
+          </button>
+        </div>
+      </div>
+    </main>
+    <dialog id="seeit" aria-labelledby="seeit-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>Speculative fiction</small>
+      <h2 id="seeit-title">SeeIt©</h2>
+      <p>
+        Three people navigate a surveillance system sold as a promise of safety. A student
+        scrambles its data while a repairman makes his living keeping it running.
+      </p>
+    </dialog>
+    <dialog id="zond-5" aria-labelledby="zond-5-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>Creative nonfiction</small>
+      <h2 id="zond-5-title">Zond 5</h2>
+      <p>
+        A recurring dream of flying out of my bedroom meets the story of two tortoises
+        sent around the moon in 1968.
+      </p>
+    </dialog>
+  </body>
+</html>

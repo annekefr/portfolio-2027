@@ -1,0 +1,152 @@
+@font-face {
+    font-family: "MonoSpatial";
+    src: url("./fonts/MonoSpatial.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "SemiBoldItalic";
+    src: url("./fonts/LTSuperior-SemiBoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Italic";
+    src: url("./fonts/LTSuperior-Italic.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "CallingCode";
+    src: url("./fonts/CallingCode-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "BankPrinter";
+    src: url("./fonts/F25_Bank_Printer.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "BankPrinterBold";
+    src: url("./fonts/F25_Bank_Printer_Bold.ttf") format("truetype");
+}
+
+
+/* Category buttons and arrows */
+.pair {
+  display: inline-flex;
+  align-items: stretch;
+  background: white;
+  border: 1px solid;
+  border-radius: 10px;
+}
+
+.pair button,
+.pair a,
+#paths .pair button {
+  position: static;
+  transform: none;
+  font: inherit;
+  border: 0;
+  background: white;
+  color: inherit;
+  border-radius: inherit;
+  padding: 6px 12px;
+}
+
+.pair a {
+  border-left: 1px dotted #aaa;
+  border-radius: 0 10px 10px 0;
+}
+
+.pair a:hover,
+.pair button:hover,
+#paths .pair button:hover {
+  color: blue;
+}
+
+#paths .pair {
+  font: 13px "MonoSpatial";
+}
+
+.node {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%, -30px);
+  pointer-events: auto;
+  text-align: center;
+  font: clamp(20px, 2vw, 48px) "MonoSpatial";
+}
+
+.node small {
+  background: white;
+  padding: 2px;
+}
+
+/* Individual category pages */
+.collection {
+  max-width: 850px;
+  margin: 6vw auto;
+}
+
+.collection h1 {
+  width: fit-content;
+  font-size: clamp(48px, 7vw, 120px);
+  padding: 12px 24px;
+}
+
+.collection > small {
+  margin-bottom: 46px;
+}
+
+.collection section {
+  border-top: 1px solid;
+  padding: 22px 12px;
+}
+
+.collection section:target {
+  border-color: #b82f22;
+  background: #fafaf6;
+}
+
+.collection h2 {
+  font-size: clamp(32px, 4vw, 68px);
+}
+
+.collection p {
+  max-width: 54ch;
+  font: 20px/1.45 Georgia;
+}
+
+.collection p a {
+  font: 14px "MonoSpatial";
+  text-decoration: underline;
+}
+
+/* Small screens */
+@media (max-width: 760px) {
+  article {
+    grid-template-columns: 1fr;
+    margin: 24px 0;
+  }
+
+  .node {
+    position: static;
+    transform: none;
+    width: 100%;
+  }
+
+  .node {
+    text-align: left;
+    border-top: 1px dotted #aaa;
+    padding-top: 12px;
+  }
+
+  .node .pair {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .node button {
+    flex: 1;
+    text-align: left;
+  }
+}

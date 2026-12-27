@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Anneke Franzmeier — Temporal</title>
+    <link rel="stylesheet" href="timeline.css" />
+    <script src="timeline.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="index.html">← Anneke Franzmeier / Index</a>
+      <nav>
+        <a href="static.html">Static</a>
+        <a href="temporal.html" aria-current="page">Temporal</a>
+        <a href="semantic.html">Semantic</a>
+        <a href="hosted.html">Hosted</a>
+      </nav>
+    </header>
+    <main>
+      <div class="heading">
+        <h1>Temporal</h1>
+        <p>time-based mediums</p>
+      </div>
+      <div class="scroll" tabindex="0" aria-label="Temporal timeline">
+        <div class="track" style="--count: 9">
+          <!-- Add an image inside each empty frame when ready. -->
+          <button aria-haspopup="dialog" aria-controls="bergain" style="--shift: 1">
+            <span class="label">Berghain</span>
+            <span class="frame"> <img src="./images/temporal/temporal-covers/bergain-cover.png" alt=""></span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="coney-island" style="--shift: 0">
+            <span class="label">Coney Island</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/coney-island-cover.png" alt=""></span>
+            <span class="year">2025</span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="containment" style="--shift: 1">
+            <span class="label">Containment</span>
+            <span class="frame"> <img src="./images/temporal/temporal-covers/containment-cover.png" alt=""></span>
+            <span class="year">2025</span>
+          </button>
+          <!-- <button aria-haspopup="dialog" aria-controls="tk" style="--shift: 0">
+            <span class="label">TK</span>
+            <span class="frame"><img src=></span>
+            <span class="year">2023, 2025</span>
+          </button> -->
+          <button aria-haspopup="dialog" aria-controls="abjection" style="--shift: 1">
+            <span class="label">Abjection</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/abjection-cover.png"></span>
+            <span class="year">2024</span>
+          </button>
+          <button
+            aria-haspopup="dialog"
+            aria-controls="dear-tumblr-diary"
+            style="--shift: 0"
+          >
+            <span class="label">Dear Tumblr Diary</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/dear-tumblr-diary-cover.png"></span>
+            <span class="year">2024</span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="untitled" style="--shift: 1">
+            <span class="label">Untitled</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/untitled-cover.png"></span>
+            <span class="year">2023</span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="replika" style="--shift: 0">
+            <span class="label">Replika</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/replika-cover.png"></span>
+            <span class="year">2021</span>
+          </button>
+          <button aria-haspopup="dialog" aria-controls="without-you" style="--shift: 0">
+            <span class="label">Without You</span>
+            <span class="frame"><img src="./images/temporal/temporal-covers/without-you-cover.png"></span>
+            <span class="year">2019</span>
+          </button>
+        </div>
+      </div>
+    </main>
+    <dialog id="bergain" aria-labelledby="bergain-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="bergain-title">Bergain</h2>
+      <iframe
+        title="Bergain"
+        data-src="https://www.youtube-nocookie.com/embed/1PQvSglJcDs"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <a
+        href="https://www.youtube.com/watch?v=1PQvSglJcDs"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="without-you" aria-labelledby="without-you-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2019</small>
+      <h2 id="without-you-title">Without You</h2>
+      <iframe
+        title="Without You"
+        data-src="https://www.youtube-nocookie.com/embed/z2LoB7HfdbQ"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was my first ever shortfilm. I created this for a scholastic compition--
+        where it received an honorable mention.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=z2LoB7HfdbQ"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="replika" aria-labelledby="replika-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2021</small>
+      <h2 id="replika-title">Replika</h2>
+      <iframe
+        title="Replika"
+        data-src="https://www.youtube-nocookie.com/embed/LqyVFp5zVl0"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was a short film I wrote and directed for my IB film class. This is one of my
+        only fully narrrative projects.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=LqyVFp5zVl0"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="untitled" aria-labelledby="untitled-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2023</small>
+      <h2 id="untitled-title">Untitled</h2>
+      <iframe
+        title="Untitled"
+        data-src="https://www.youtube-nocookie.com/embed/sq5FmcRaH5s"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was an experiment in using AfterEffects alongisde footage from a scrapped
+        short film I was working on. The sound to this was written and composed by me, and
+        then altered using Adobe Audition. I was interested in the idea of creating a
+        video that was more about the sound and the mood, rather than a narrative.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=sq5FmcRaH5s"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="dear-tumblr-diary" aria-labelledby="dear-tumblr-diary-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2024</small>
+      <h2 id="dear-tumblr-diary-title">Dear Tumblr Diary</h2>
+      <iframe
+        title="Dear Tumblr Diary"
+        data-src="https://www.youtube-nocookie.com/embed/xPA3IBqhCAY"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This short film was based upon a real diary I found on Tumblr. Since making this,
+        the user has privatised their diary however I was really fascintaed with the ideas
+        around voyarism and the internet, and how we interact with content that is meant
+        to be private but is still public. I was also interested in the aesthetics of
+        Tumblr, and how to recreate that in a video form.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=xPA3IBqhCAY"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="abjection" aria-labelledby="abjection-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2024</small>
+      <h2 id="abjection-title">Abjection</h2>
+      <iframe
+        title="Abjection"
+        data-src="https://www.youtube-nocookie.com/embed/R5Neq8I4b4k"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was a final for a class on the Suburban Gothic. The video was created around
+        Julia kristeva's theory of the abject, and the way that the suburban home can be a
+        site of abjection. I was interested in the way that the suburban home can be a
+        site of both comfort and horror. All of the footage is my own that I have
+        collected over the years.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=R5Neq8I4b4k"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="tk" aria-labelledby="tk-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2023, 2025</small>
+      <h2 id="tk-title">TK</h2>
+      <video controls playsinline data-src="media/punkShow.mov"></video>
+      <p hidden class="missing">The local film file is unavailable.</p>
+    </dialog>
+    <dialog id="containment" aria-labelledby="containment-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2025</small>
+      <h2 id="containment-title">Containment</h2>
+      <iframe
+        title="Containment"
+        data-src="https://www.youtube-nocookie.com/embed/-oj3WqFWhdk"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was a final short film for my editing class. This was based on a poem I wrote
+        which I then found and collected archival footage to combine with the poem. I was
+        interested in the way space can represent emotion, and trauma. Much of the footage
+        I used was sourced from the Historic England Archive alongside the Met's archival
+        footage.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=-oj3WqFWhdk"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+    <dialog id="coney-island" aria-labelledby="coney-island-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>2025</small>
+      <h2 id="coney-island-title">Coney Island</h2>
+      <iframe
+        title="Coney Island"
+        data-src="https://www.youtube-nocookie.com/embed/4fq2xtAHpdY"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <p>
+        This was a recent work I made, riffing off of the aesthetics I developed
+        Containment. This was also an experiment using Adobe Audition to alter my sound
+        design. I was interested in the aesthetics of Nostalgia, and how to create that in
+        a sonic form.
+      </p>
+      <a
+        href="https://www.youtube.com/watch?v=4fq2xtAHpdY"
+        target="_blank"
+        rel="noopener"
+      >
+        Watch on YouTube ↗
+      </a>
+    </dialog>
+  </body>
+</html>

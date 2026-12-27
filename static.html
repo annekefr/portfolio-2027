@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Anneke Franzmeier — Static</title>
+    <link rel="stylesheet" href="static.css" />
+    <script src="static-images.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="index.html">← Anneke Franzmeier / Index</a>
+      <nav>
+        <a href="static.html" aria-current="page">Static</a>
+        <a href="temporal.html">Temporal</a>
+        <a href="semantic.html">Semantic</a>
+        <a href="hosted.html">Hosted</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="heading">
+        <h1>Static</h1>
+        <span>Fine art &amp; digital art</span>
+        <button id="atlas">Machine Intimacy ↗</button>
+      </div>
+
+      <!-- Change the image lists in static-images.js. -->
+      <div class="spectrum">
+        <section id="digital">
+          <h2>Digital</h2>
+          <div class="works"></div>
+        </section>
+        <section id="physical">
+          <h2>Physical</h2>
+          <div class="works"></div>
+        </section>
+      </div>
+      <footer>
+        <span id="total"></span>
+        <span>Click a work to enlarge</span>
+      </footer>
+    </main>
+    <dialog id="viewer" aria-label="Artwork viewer">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <img alt="" />
+      <div class="controls">
+        <button id="previous" aria-label="Previous artwork">←</button>
+        <span id="caption"></span>
+        <button id="next" aria-label="Next artwork">→</button>
+      </div>
+    </dialog>
+    <dialog id="machine-intimacy" aria-labelledby="machine-intimacy-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <small>Research atlas</small>
+      <h2 id="machine-intimacy-title">Machine Intimacy</h2>
+      <p>
+        We love places, objects and fictional characters. What changes when the
+        thing we love can tell us it loves us back?
+      </p>
+    </dialog>
+    <script src="spectrum.js" defer></script>
+  </body>
+</html>

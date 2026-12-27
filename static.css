@@ -1,0 +1,325 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #000000;
+  color: #f9f7ef;
+  margin: 0;
+  padding: 0 3vw;
+  font:
+    12px Arial,
+    sans-serif;
+}
+button,
+a {
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+a:hover,
+[aria-current],
+#atlas:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+header,
+nav,
+.heading,
+footer,
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+header,
+footer,
+.controls {
+  font: 11px monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #666;
+  flex-wrap: wrap;
+}
+.heading {
+  padding: 16px 0;
+  align-items: baseline;
+}
+h1,
+h2 {
+  margin: 0;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+h1 {
+  font:
+    normal clamp(48px, 6vw, 98px)/0.92 "Times New Roman",
+    serif;
+  letter-spacing: -0.055em;
+}
+.heading span {
+  font:
+    italic clamp(17px, 2vw, 30px) Georgia,
+    serif;
+  margin-right: auto;
+}
+#atlas {
+  font: 12px monospace;
+}
+
+/* Dotted axes and edge labels */
+.spectrum {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px dotted #ddd;
+  isolation: isolate;
+}
+.spectrum::before,
+.spectrum::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+}
+.spectrum::before {
+  inset: 5% 50% 5% auto;
+  border-left: 2px dotted #aaa;
+}
+.spectrum::after {
+  inset: 50% 5% auto;
+  border-top: 2px dotted #aaa;
+}
+section {
+  position: relative;
+  padding: 5vh 0.3vw 5vh 15vw;
+}
+#physical {
+  padding-inline: 0.3vw 15vw;
+}
+h2 {
+  position: absolute;
+  top: 50%;
+  left: 2vw;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+  font-size: clamp(15px, 1.65vw, 28px);
+  letter-spacing: 0.025em;
+}
+#physical h2 {
+  left: auto;
+  right: 2vw;
+  transform: translateY(-50%);
+}
+
+/* The images retain their original proportions. */
+.works {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: clamp(96px, 14vh, 186px);
+  gap: 0;
+}
+.works button {
+  min-height: 0;
+  position: relative;
+  cursor: zoom-in;
+  transition: transform 0.2s;
+}
+.works img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Offset neighboring columns in opposite directions on each side. */
+.works {
+  padding-block: clamp(32px, 5.5vh, 72px);
+}
+.works button {
+  translate: var(--x, 0%) var(--y, 0%);
+  scale: calc(var(--size, 1) * 1.28);
+}
+#digital .works button:nth-child(9n + 1) {
+  --x: -6%;
+  --y: 34%;
+  --size: 0.76;
+}
+#digital .works button:nth-child(9n + 2) {
+  --x: 4%;
+  --y: -24%;
+  --size: 0.94;
+}
+#digital .works button:nth-child(9n + 3) {
+  --x: -2%;
+  --y: 13%;
+  --size: 0.86;
+}
+#digital .works button:nth-child(9n + 4) {
+  --x: 0%;
+  --y: 21%;
+  --size: 1;
+}
+#digital .works button:nth-child(9n + 5) {
+  --x: -8%;
+  --y: -27%;
+  --size: 0.76;
+}
+#digital .works button:nth-child(9n + 6) {
+  --x: 2%;
+  --y: 29%;
+  --size: 0.97;
+}
+#digital .works button:nth-child(9n + 7) {
+  --x: -7%;
+  --y: 18%;
+  --size: 0.85;
+}
+#digital .works button:nth-child(9n + 8) {
+  --x: 1%;
+  --y: -15%;
+  --size: 1;
+}
+#digital .works button:nth-child(9n + 9) {
+  --x: 6%;
+  --y: 21%;
+  --size: 0.72;
+}
+#physical .works button:nth-child(9n + 1) {
+  --x: 1%;
+  --y: -20%;
+  --size: 1;
+}
+#physical .works button:nth-child(9n + 2) {
+  --x: -2%;
+  --y: 28%;
+  --size: 0.79;
+}
+#physical .works button:nth-child(9n + 3) {
+  --x: 5%;
+  --y: -7%;
+  --size: 0.92;
+}
+#physical .works button:nth-child(9n + 4) {
+  --x: -3%;
+  --y: -25%;
+  --size: 0.86;
+}
+#physical .works button:nth-child(9n + 5) {
+  --x: 2%;
+  --y: 22%;
+  --size: 1;
+}
+#physical .works button:nth-child(9n + 6) {
+  --x: 9%;
+  --y: -17%;
+  --size: 0.71;
+}
+#physical .works button:nth-child(9n + 7) {
+  --x: 0%;
+  --y: -30%;
+  --size: 0.97;
+}
+#physical .works button:nth-child(9n + 8) {
+  --x: -7%;
+  --y: 15%;
+  --size: 0.82;
+}
+#physical .works button:nth-child(9n + 9) {
+  --x: 3%;
+  --y: -10%;
+  --size: 1;
+}
+.works button:is(:hover, :focus-visible) {
+  transform: scale(1.09);
+  z-index: 2;
+}
+footer {
+  padding: 14px 0;
+  white-space: pre;
+}
+
+/* Full-size viewer */
+dialog {
+  background: #090909;
+  color: inherit;
+  border: 1px dotted #aaa;
+  padding: 22px;
+  width: min(94vw, 500px);
+}
+dialog::backdrop {
+  background: #000e;
+}
+form button {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  font-size: 28px;
+  background: #080808;
+  width: 40px;
+  height: 40px;
+}
+#viewer {
+  width: min(94vw, 1200px);
+}
+#viewer img {
+  width: 100%;
+  height: 72dvh;
+  object-fit: contain;
+}
+.controls button {
+  font-size: 26px;
+  padding: 6px 12px;
+}
+dialog h2 {
+  position: static;
+  writing-mode: horizontal-tb;
+  transform: none;
+  margin: 22px 0;
+}
+dialog p {
+  font: 18px/1.5 Georgia;
+}
+@media (max-width: 760px) {
+  .heading {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .heading span {
+    display: none;
+  }
+  header,
+  footer {
+    font-size: 10px;
+    gap: 10px;
+  }
+  .works {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 16vw;
+    padding-block: 5vw;
+  }
+  .works button {
+    translate: 0 22%;
+  }
+  #digital .works button:nth-child(even),
+  #physical .works button:nth-child(odd) {
+    translate: 0 -22%;
+  }
+  #physical .works button:nth-child(even) {
+    translate: 0 22%;
+  }
+  section {
+    padding: 16px 0.3vw 16px 11vw;
+  }
+  #physical {
+    padding-inline: 0.3vw 11vw;
+  }
+  footer {
+    white-space: normal;
+  }
+}
