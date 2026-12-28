@@ -9,28 +9,14 @@
   </head>
   <body>
     <header>
-        <div id="paths">
-      INDEX
-      <div class="pair">
-        <button aria-haspopup="dialog" aria-controls="static">STATIC</button>
-        <a href="static.html" aria-label="Open Static page">↗</a>
+      <div id="paths" role="navigation" aria-label="Categories">
+        INDEX
+        <a class="pair" href="static.html">STATIC</a>
+        <a class="pair" href="temporal.html">TEMPORAL</a>
+        <a class="pair" href="semantic.html">SEMANTIC</a>
+        <a class="pair" href="hosted.html">HOSTED</a>
       </div>
-      <div class="pair">
-        <button aria-haspopup="dialog" aria-controls="temporal">TEMPORAL</button>
-        <a href="temporal.html" aria-label="Open Temporal page">↗</a>
-      </div>
-      <div class="pair">
-        <button aria-haspopup="dialog" aria-controls="semantic">SEMANTIC</button>
-        <a href="semantic.html" aria-label="Open Semantic page">↗</a>
-      </div>
-      <div class="pair">
-        <button aria-haspopup="dialog" aria-controls="hosted">HOSTED</button>
-        <a href="hosted.html" aria-label="Open Hosted page">↗</a>
-      </div>
-    </div>
     </header>
-
-    
 
     <!-- Project map -->
     <main>
@@ -52,81 +38,32 @@
         </h1>
         <small>Design & Technology / New York City</small>
         <p>
-          I work with code, images and stories to explore how technology changes what we
-          remember and who we get close to.
+          Multi-media Artist, Writer, Design Technologist, Internet Enthusiast, Amateur Podcaster, Robot Curious, Paranormal Investigator, Short-form Content Denier.
         </p>
       </aside>
       <article>
         <div class="node" style="--x: 41%; --y: 32%">
-          <div class="pair">
-            <button aria-haspopup="dialog" aria-controls="static">Static</button>
-            <a href="static.html" aria-label="Open Static page">↗</a>
-          </div>
+          <a class="pair" href="static.html">STATIC</a>
           <small>digital art / fine art</small>
         </div>
 
         <div class="node" style="--x: 66%; --y: 56%">
-          <div class="pair">
-            <button aria-haspopup="dialog" aria-controls="temporal">Temporal</button>
-            <a href="temporal.html" aria-label="Open Temporal page">↗</a>
-          </div>
+          <a class="pair" href="temporal.html">TEMPORAL</a>
           <small>time-based work</small>
         </div>
 
         <div class="node" style="--x: 86%; --y: 25%">
-          <div class="pair">
-            <button aria-haspopup="dialog" aria-controls="semantic">Semantic</button>
-            <a href="semantic.html" aria-label="Open Semantic page">↗</a>
-          </div>
+          <a class="pair" href="semantic.html">SEMANTIC</a>
           <small>writing</small>
         </div>
 
         <div class="node" style="--x: 15%; --y: 75%">
-          <div class="pair">
-            <button aria-haspopup="dialog" aria-controls="hosted">Hosted</button>
-            <a href="hosted.html" aria-label="Open Hosted page">↗</a>
-          </div>
+          <a class="pair" href="hosted.html">HOSTED</a>
           <small> web / code / physical computing </small>
         </div>
       </article>
     </main>
 
-
-    <!-- Category popups and work links -->
-
-    <dialog id="static" aria-labelledby="static-title">
-      <button onclick="this.closest('dialog').close()" aria-label="Close">×</button>
-      <h3 id="static-title" style="margin-bottom: 20px">Static</h3>
-      <a href="static.html#machine-intimacy">Machine Intimacy ↗</a>
-    </dialog>
-
-    <dialog id="temporal" aria-labelledby="temporal-title">
-      <button onclick="this.closest('dialog').close()" aria-label="Close">×</button>
-      <h3 id="temporal-title" style="margin-bottom: 20px">Temporal</h3>
-      <a href="temporal.html#bergain">✶⋆.˚ Berghain ✶⋆.˚</a>
-      <a href="temporal.html#coney-island">˚˖𓍢ִ໋❀ Coney Island ˚˖𓍢ִ໋❀</a>
-      <a href="temporal.html#containment">✶⋆.˚ Containment ✶⋆.˚ </a>
-      <a href="temporal.html#tk">⋆⭒˚.⋆TK ⋆⭒˚.⋆</a>
-      <a href="temporal.html#abjection">˚˖𓍢ִ໋❀ Abjection ˚˖𓍢ִ໋❀</a>
-      <a href="temporal.html#dear-tumblr-diary">˖᯽ ݁˖Dear Tumblr Diary ˖᯽ ݁˖</a>
-      <a href="temporal.html#untitled">✶⋆.˚Untitled ✶⋆.˚</a>
-      <a href="temporal.html#replika">˚˖𓍢ִ໋❀ Replika ˚˖𓍢ִ໋❀</a>
-      <a href="temporal.html#without-you">⋆.ೃ࿔*:･Without You ⋆.ೃ࿔*:･</a>
-    </dialog>
-
-    <dialog id="semantic" aria-labelledby="semantic-title">
-      <button onclick="this.closest('dialog').close()" aria-label="Close">×</button>
-      <h3 id="semantic-title" style="margin-bottom: 20px">Semantic</h3>
-      <a href="semantic.html#seeit">SeeIt© ↗</a>
-      <a href="semantic.html#zond-5">Zond 5 ↗</a>
-    </dialog>
-
-    <dialog id="hosted" aria-labelledby="hosted-title">
-      <button onclick="this.closest('dialog').close()" aria-label="Close">×</button>
-      <h3 id="hosted-title" style="margin-bottom: 20px">Hosted</h3>
-      <a href="hosted.html#the-unreliable-archive">The Unreliable Archive ↗</a>
-      <a href="hosted.html#code">Creative coding ↗</a>
-    </dialog>
 
     <!-- About -->
 
@@ -139,12 +76,5 @@
         together creative coding, moving images and writing.
       </p>
     </dialog>
-    <script>
-      // Each category name opens its matching popup.
-      for (const button of document.querySelectorAll("button[aria-controls]")) {
-        button.onclick = () =>
-          document.getElementById(button.getAttribute("aria-controls")).showModal();
-      }
-    </script>
   </body>
 </html>

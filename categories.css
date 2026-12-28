@@ -29,36 +29,18 @@
 }
 
 
-/* Category buttons and arrows */
+/* Each category and its arrow form one link. */
 .pair {
   display: inline-flex;
-  align-items: stretch;
+  align-items: center;
+  padding-left: 12px;
   background: white;
   border: 1px solid;
-  border-radius: 10px;
 }
 
-.pair button,
-.pair a,
-#paths .pair button {
-  position: static;
-  transform: none;
-  font: inherit;
-  border: 0;
-  background: white;
-  color: inherit;
-  border-radius: inherit;
-  padding: 6px 12px;
-}
 
-.pair a {
-  border-left: 1px dotted #aaa;
-  border-radius: 0 10px 10px 0;
-}
-
-.pair a:hover,
-.pair button:hover,
-#paths .pair button:hover {
+.pair:hover,
+.pair:focus-visible {
   color: blue;
 }
 
@@ -103,7 +85,7 @@
 }
 
 .collection section:target {
-  border-color: #b82f22;
+  border-color: #1100ff;
   background: #fafaf6;
 }
 
@@ -143,10 +125,5 @@
   .node .pair {
     display: flex;
     justify-content: space-between;
-  }
-
-  .node button {
-    flex: 1;
-    text-align: left;
   }
 }

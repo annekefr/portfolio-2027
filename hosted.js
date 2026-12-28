@@ -1,6 +1,12 @@
 // Positions are center x, center y and width, as percentages of the map.
 const works = [
   {
+    title: "Everything, Anywhere, Before",
+    file: "../temporal/temporal-covers/E-E-B-cover.png",
+    position: [43, 68, 14],
+    gallery: "everything-anywhere-before",
+  },
+  {
     title: "Digital Tarot",
     date: "2024",
     file: "web-cover/digital-tarot-cover.png",
@@ -80,6 +86,13 @@ projectLink.style.marginTop = "1em";
 viewer.append(projectLink);
 
 function showWork(work) {
+  if (work.gallery) {
+    const gallery = document.getElementById(work.gallery);
+    gallery.showModal();
+    gallery.scrollTop = 0;
+    return;
+  }
+
   viewer.querySelector("h2").textContent = work.title;
   viewer.querySelector("img").src = "images/hosted/" + work.file;
   viewer.querySelector("p").textContent = work.description;
@@ -121,9 +134,19 @@ viewer.addEventListener("click", (event) => {
     event.clientY > bounds.bottom
   ) viewer.close();
 });
-function openArchive() {
+function openLinkedWork() {
+  const work = works.find((item) => item.gallery && location.hash === "#" + item.gallery);
+  if (work) return showWork(work);
+
   if (location.hash === "#the-unreliable-archive")
     showWork(works.find((work) => work.file === "Untraceble_Archive.jpg"));
 }
-window.addEventListener("hashchange", openArchive);
-openArchive();
+window.addEventListener("hashchange", openLinkedWork);
+openLinkedWork();
+
+const installation = document.getElementById("everything-anywhere-before");
+installation.addEventListener("close", () => {
+  if (location.hash === "#" + installation.id) {
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+});

@@ -113,7 +113,6 @@ h3 {
 
 h1 {
   border: 1px solid;
-  border-radius: 18px;
   padding: 1vw;
   position: relative;
 }
@@ -187,50 +186,6 @@ small {
   margin: 7px 0;
 }
 
-/* Sketch timeline */
-section {
-  border-top: 6px solid;
-  padding: 22px 0 38px;
-}
-
-h2 {
-  font-size: 3vw;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-nav {
-  margin-top: 30px;
-  align-items: stretch;
-  border-top: 1px solid;
-}
-
-nav a {
-  position: relative;
-  padding: 18px 6px;
-  width: 14.28%;
-  border-left: 1px dotted #888;
-}
-
-nav a:before {
-  content: "";
-  position: absolute;
-  top: -4px;
-  left: -4px;
-  background: #ff0066;
-  border-radius: 50%;
-  width: 8px;
-  height: 8px;
-}
-
-strong {
-  display: block;
-  font: 1.55vw/1.1 "MonoSpatial";
-  text-transform: none;
-  letter-spacing: -0.03em;
-  margin-top: 14px;
-}
 
 /* Popups */
 dialog {

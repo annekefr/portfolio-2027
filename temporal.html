@@ -6,6 +6,59 @@
     <title>Anneke Franzmeier — Temporal</title>
     <link rel="stylesheet" href="timeline.css" />
     <script src="timeline.js" defer></script>
+    <style>
+      .project-link {
+        display: inline-block;
+        margin: 0 8px 18px 0;
+        padding: 9px 14px;
+        border: 1px solid;
+        font: 13px monospace;
+        text-decoration: none;
+      }
+
+      .project-link:is(:hover, :focus-visible) {
+        background: var(--ink);
+        color: white;
+      }
+      [aria-controls="everything-anywhere-before"] .label {
+        font-size: 12px;
+        line-height: 1.1;
+        white-space: normal;
+        max-height: 145px;
+      }
+
+      #everything-anywhere-before {
+        width: min(94vw, 1160px, 122dvh);
+      }
+
+      #eab-title {
+        margin: 0 36px 22px 0;
+        font-size: clamp(28px, 4vw, 48px);
+      }
+
+      .film-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 16px;
+      }
+
+      .film-grid figure {
+        margin: 0;
+      }
+
+      .film-grid figcaption {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 8px;
+        font: 12px monospace;
+      }
+
+      @media (max-width: 720px) {
+        .film-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -24,7 +77,12 @@
       </div>
       <div class="scroll" tabindex="0" aria-label="Temporal timeline">
         <div class="track" style="--count: 9">
-          <!-- Add an image inside each empty frame when ready. -->
+          <button aria-haspopup="dialog" aria-controls="everything-anywhere-before" style="--shift: 0">
+            <span class="label">Everything, Anywhere, Before</span>
+            <span class="frame">
+              <img src="./images/temporal/temporal-covers/E-E-B-cover.png" alt="" />
+            </span>
+          </button>
           <button aria-haspopup="dialog" aria-controls="bergain" style="--shift: 1">
             <span class="label">Berghain</span>
             <span class="frame"> <img src="./images/temporal/temporal-covers/bergain-cover.png" alt=""></span>
@@ -76,6 +134,82 @@
         </div>
       </div>
     </main>
+    <dialog id="everything-anywhere-before" aria-labelledby="eab-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="eab-title">Everything, Anywhere, Before</h2>
+      <a class="project-link" href="hosted.html#everything-anywhere-before">
+        View photos and code in Hosted →
+      </a>
+      <div class="film-grid">
+        <figure>
+          <iframe
+            title="Everything, Anywhere, Before — 01"
+            data-film="https://www.youtube-nocookie.com/embed/gKYIIEvY6EY"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            <span>01 / 04</span>
+            <a href="https://www.youtube.com/watch?v=gKYIIEvY6EY" target="_blank" rel="noopener">
+              Watch on YouTube ↗
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe
+            title="Everything, Anywhere, Before — 02"
+            data-film="https://www.youtube-nocookie.com/embed/iI1NzzcEg7M"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            <span>02 / 04</span>
+            <a href="https://www.youtube.com/watch?v=iI1NzzcEg7M" target="_blank" rel="noopener">
+              Watch on YouTube ↗
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe
+            title="Everything, Anywhere, Before — 03"
+            data-film="https://www.youtube-nocookie.com/embed/laAkScaeQB4"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            <span>03 / 04</span>
+            <a href="https://www.youtube.com/watch?v=laAkScaeQB4" target="_blank" rel="noopener">
+              Watch on YouTube ↗
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe
+            title="Everything, Anywhere, Before — 04"
+            data-film="https://www.youtube-nocookie.com/embed/wZ79BVKQph8"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            <span>04 / 04</span>
+            <a href="https://www.youtube.com/watch?v=wZ79BVKQph8" target="_blank" rel="noopener">
+              Watch on YouTube ↗
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </dialog>
+    <script>
+      // Load all four players only while the gallery is open.
+      const gallery = document.getElementById("everything-anywhere-before");
+      new MutationObserver(() => {
+        for (const player of gallery.querySelectorAll("iframe")) {
+          if (gallery.open) player.src = player.dataset.film;
+          else player.removeAttribute("src");
+        }
+      }).observe(gallery, { attributes: true, attributeFilter: ["open"] });
+    </script>
+
     <dialog id="bergain" aria-labelledby="bergain-title">
       <form method="dialog"><button aria-label="Close">×</button></form>
       <h2 id="bergain-title">Bergain</h2>

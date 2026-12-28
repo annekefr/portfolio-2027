@@ -124,6 +124,48 @@
         }
       }
     </style>
+    <style>
+      .project-link {
+        display: inline-block;
+        margin: 0 8px 18px 0;
+        padding: 9px 14px;
+        border: 1px solid;
+        font: 13px monospace;
+        text-decoration: none;
+      }
+
+      .project-link:is(:hover, :focus-visible) {
+        background: var(--ink);
+        color: white;
+      }
+
+      #everything-anywhere-before {
+        width: min(94vw, 1080px);
+      }
+
+      .installation-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap: 18px;
+      }
+
+      .installation-grid img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: contain;
+        background: #faf9f6;
+      }
+
+      .installation-grid a {
+        font: italic 14px Georgia, serif;
+        text-decoration: none;
+      }
+
+      .installation-grid a:hover {
+        text-decoration: underline;
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -241,6 +283,36 @@
         </section>
       </div>
     </main>
+    <dialog id="everything-anywhere-before" aria-labelledby="installation-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="installation-title">Everything, Anywhere, Before</h2>
+      <a class="project-link" href="temporal.html#everything-anywhere-before">
+        Watch films in Temporal →
+      </a>
+      <a class="project-link" href="https://github.com/annekefr/Everything-Anywhere-Before"
+         target="_blank" rel="noopener noreferrer">
+        View code on GitHub ↗
+      </a>
+      <div class="installation-grid">
+        <a href="images/hosted/E-E-B/web/afar.jpg" target="_blank" rel="noopener">
+          <img src="images/hosted/E-E-B/web/afar.jpg" loading="lazy" alt="" />
+          01 / Installation view ↗
+        </a>
+        <a href="images/hosted/E-E-B/web/closeup.jpg" target="_blank" rel="noopener">
+          <img src="images/hosted/E-E-B/web/closeup.jpg" loading="lazy" alt="" />
+          02 / Detail ↗
+        </a>
+        <a href="images/hosted/E-E-B/web/Diaramma.jpg" target="_blank" rel="noopener">
+          <img src="images/hosted/E-E-B/web/Diaramma.jpg" loading="lazy" alt="" />
+          03 / Diorama ↗
+        </a>
+        <a href="images/hosted/E-E-B/FloorPlan1.png" target="_blank" rel="noopener">
+          <img src="images/hosted/E-E-B/FloorPlan1.png" loading="lazy" alt="" />
+          04 / Floor plan ↗
+        </a>
+      </div>
+    </dialog>
+
     <dialog id="viewer" aria-labelledby="work-title" aria-describedby="description">
       <form method="dialog"><button aria-label="Close">×</button></form>
       <h2 id="work-title"></h2>
